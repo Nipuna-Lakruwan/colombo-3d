@@ -2,6 +2,8 @@
 
 Fly over central Colombo in the browser: 17,141 building outlines from OpenStreetMap, the sun on its true path from day to night, and the current Kelani River level on a gauge board at Nagalagam Street. Kandana, a town 13 km to the north, is a second place you can switch to, with 20,231 buildings.
 
+**Live: https://nipuna-lakruwan.github.io/colombo-3d/**
+
 ![Fort and Galle Face in the afternoon](docs/day.jpg)
 ![The Lotus Tower at dusk during the fly-through](docs/night.jpg)
 ![Kandana](docs/kandana.jpg)
