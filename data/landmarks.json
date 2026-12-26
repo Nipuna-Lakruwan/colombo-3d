@@ -1,0 +1,12 @@
+{
+  "note": "Heights that replace or confirm the OpenStreetMap value. Every entry needs a source that can be opened.",
+  "accessed": "2026-12-26",
+  "heights": [
+    { "osm": "way/728831229", "name": "Lotus Tower", "height_m": 351.5, "source": "Council on Vertical Urbanism", "url": "https://www.skyscrapercenter.com/building/id/13823", "note": "Architectural height. The same page gives 356.3 m to the tip, which is the value in OpenStreetMap." },
+    { "osm": "way/533355035", "name": "Altair", "height_m": 240, "source": "Council on Vertical Urbanism", "url": "https://www.skyscrapercenter.com/building/altair/15495", "keepParts": true },
+    { "osm": "way/369399050", "name": "Bank of Ceylon Headquarters", "height_m": 105, "source": "Council on Vertical Urbanism", "url": "https://www.skyscrapercenter.com/building/bank-of-ceylon-headquarters/10253" },
+    { "osm": "way/1054624847", "name": "Colombo City Center", "height_m": 183, "source": "Council on Vertical Urbanism", "url": "https://www.skyscrapercenter.com/city/colombo/buildings", "note": "OpenStreetMap has 152 m." },
+    { "osm": "way/1229287238", "name": "Capitol TwinPeaks", "height_m": 182, "source": "Council on Vertical Urbanism", "url": "https://www.skyscrapercenter.com/city/colombo/buildings", "note": "Listed for the East Tower. OpenStreetMap has 50 floors and no height." },
+    { "osm": "way/1229287239", "name": "Capitol TwinPeaks", "height_m": 182, "source": "Wikipedia, List of tallest structures in Sri Lanka", "url": "https://en.wikipedia.org/wiki/List_of_tallest_structures_in_Sri_Lanka", "note": "Second tower. OpenStreetMap has 50 floors and no height." }
+  ]
+}

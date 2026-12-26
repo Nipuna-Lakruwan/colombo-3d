@@ -1,0 +1,18 @@
+{
+  "name": "colombo-3d",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Fly through central Colombo in 3D, built from OpenStreetMap footprints, with the live Kelani River level.",
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "data:fetch": "node scripts/fetch-osm.mjs",
+    "data:build": "node scripts/build-city.mjs"
+  },
+  "dependencies": { "three": "^0.188.0" },
+  "devDependencies": { "@types/three": "^0.188.0", "typescript": "^7.1.2", "vite": "^8.4.6", "vitest": "^4.1.12" }
+}
